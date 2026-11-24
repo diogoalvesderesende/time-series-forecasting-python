@@ -10,7 +10,7 @@
 [![Last updated](https://img.shields.io/badge/updated-September%202026-brightgreen)](#update-history)
 [![License](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 
-👉 **[Take the full course on Udemy](https://www.udemy.com/course/forecasting-python/?referralCode=63045C9CC807EB1EBD9A)**  ·  📖 **[Read the notebooks online](https://diogoalvesderesende.github.io/time-series-forecasting-python/)**
+👉 **[Take the full course on Udemy](https://www.udemy.com/course/forecasting-python/?referralCode=63045C9CC807EB1EBD9A)**  ·  📖 **[Read the notebooks online](https://diogoalvesderesende.github.io/time-series-forecasting-python/)**  ·  🧰 **[Course materials page](https://diogo.app/resources/forecasting-python)**
 
 ---
 
@@ -35,7 +35,7 @@ But the *why* behind each line is in the videos.
 | **Students** | 13,693 enrolled |
 | **Content** | 39 sections · 397 lectures · 38h 14m of video |
 | **Last updated** | September 2026 |
-| **Instructor** | Diogo Alves de Resende — 77,000+ students across all courses |
+| **Instructor** | Diogo Alves de Resende — 145,000+ students across all courses |
 | **Level** | Beginner friendly. Basic statistics helps (linear regression, p-value) |
 | **Language** | Python |
 
@@ -258,16 +258,17 @@ All datasets are public or course-made, and each one sits in the folder that use
 
 ## About the instructor
 
-**Diogo Alves de Resende** is a data and AI instructor with 77,000+ students. He spent years in analytics leadership in Berlin, working on revenue planning at scale, and now teaches full time and builds products.
+**Diogo Alves de Resende** is a data and AI instructor with 145,000+ students. He spent years in analytics leadership in Berlin, working on revenue planning at scale, and now teaches full time and builds products.
 
 - 🎓 [All courses on Udemy](https://www.udemy.com/user/diogo-resende-2/)
-- 🌐 [thedatahero.com](https://thedatahero.com/)
+- 🌐 [diogo.app](https://diogo.app/)
+- 🧰 [Course materials page for this course](https://diogo.app/resources/forecasting-python)
 - 📬 [Newsletter, 40k+ readers](https://data-heroes-2.kit.com/)
 - 💼 [LinkedIn](https://www.linkedin.com/in/diogoalvesderesende/)
 
 ## Other courses by the same instructor
 
-If time series is your entry point, these go next: no-code AI, RAG and LLMs, AI agents, and decision science. All at [thedatahero.com](https://thedatahero.com/).
+If time series is your entry point, these go next: no-code AI, RAG and LLMs, AI agents, and decision science. All at [diogo.app](https://diogo.app/).
 
 ## Contributing
 

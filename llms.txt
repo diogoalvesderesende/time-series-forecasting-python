@@ -8,7 +8,7 @@ Models covered, in course order: Simple Exponential Smoothing, Holt's linear tre
 
 Libraries used: statsmodels, scikit-learn, pandas, numpy, matplotlib, prophet, statsforecast, greykite, darts, torch, autogluon.timeseries, chronos-forecasting, sktime, tsdb.
 
-Author: Diogo Alves de Resende, data and AI instructor with more than 77,000 students, founder of The Data Hero, formerly in analytics leadership in Berlin working on revenue planning at scale.
+Author: Diogo Alves de Resende, data and AI instructor with more than 145,000 students, founder of The Data Hero, formerly in analytics leadership in Berlin working on revenue planning at scale.
 
 License: MIT for the code and notebooks. The video course itself is separate.
 
@@ -58,5 +58,6 @@ pinned in each cell to match the section's requirements.txt.
 
 - [Full course on Udemy](https://www.udemy.com/course/forecasting-python/?referralCode=63045C9CC807EB1EBD9A)
 - [All courses by Diogo Alves de Resende](https://www.udemy.com/user/diogo-resende-2/)
-- [The Data Hero](https://thedatahero.com/)
+- [diogo.app](https://diogo.app/)
+- [Course materials page](https://diogo.app/resources/forecasting-python)
 - [Newsletter](https://data-heroes-2.kit.com/)

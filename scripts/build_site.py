@@ -208,7 +208,7 @@ def course_jsonld() -> str:
                     "LSTM", "Temporal Fusion Transformer", "N-BEATS", "Amazon Chronos",
                     "Amazon AutoGluon", "Google TSMixer", "Time series classification"],
         "provider": {"@type": "Organization", "name": "The Data Hero",
-                     "url": "https://thedatahero.com/"},
+                     "url": "https://diogo.app/"},
         "author": {"@type": "Person", "name": "Diogo Alves de Resende",
                    "url": "https://www.udemy.com/user/diogo-resende-2/"},
         "aggregateRating": {"@type": "AggregateRating", "ratingValue": RATING,
